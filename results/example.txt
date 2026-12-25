@@ -1,0 +1,8 @@
+dot 32: whole set 1309 (426-2237) | one list 1148 (330-2088) | difference 1116 (323-2149) | sign 199 (60-771) | pairs 700, D=0 in 15 | seconds 0.24, max 2.19
+dot 64: whole set 299 (159-447) | one list 184 (72-341) | difference 209 (92-366) | sign 33 (4-79) | pairs 700, D=0 in 15 | seconds 0.08, max 1.08
+dot 96: whole set 53 (45-79) | one list 27 (11-41) | difference 31 (17-50) | sign 0 (0-9) | pairs 700, D=0 in 15 | seconds 0.02, max 0.20
+tree 40: whole set 9478 (8725-10413) | one list 9232 (8600-10278) | difference 9226 (8444-10284) | sign 7145 (4530-8851) | pairs 700, D=0 in 17 | seconds 0.44, max 1.79
+tree 80: whole set 3401 (2773-5017) | one list 3216 (2618-4854) | difference 3202 (2569-4811) | sign 1505 (764-2300) | pairs 700, D=0 in 17 | seconds 0.43, max 1.75
+tree 160: whole set 177 (129-231) | one list 90 (61-134) | difference 96 (67-148) | sign 17 (3-44) | pairs 700, D=0 in 17 | seconds 0.06, max 0.82
+median size of the difference of two lists 132.0 median D 15.0
+174 s

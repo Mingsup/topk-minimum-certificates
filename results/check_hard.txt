@@ -1,0 +1,8 @@
+step 1 for K4 (2072 intervals): target reached False, 3-colourable False, at most 15309 states, 1 s
+step 1 for K4 minus an edge (1928 intervals): target reached True, 3-colourable True, at most 15309 states, 1 s
+step 1 for triangle (1014 intervals): target reached True, 3-colourable True, at most 200571 states, 6 s
+colouring lemma, all graphs with up to 4 vertices: 75 cases, 0 wrong, nontrivial 1
+step 2, all query sets: 74615 cases, 0 wrong, nontrivial 65941
+step 1, random tests: 18219 cases, 0 wrong, nontrivial 1007
+step 2, integer program on the whole instance: 9251 cases, 0 wrong, nontrivial 9165
+wrong in total 0

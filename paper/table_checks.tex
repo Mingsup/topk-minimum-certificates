@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering\small
+\caption{Comparisons with reference programs on random instances. The last column counts mismatches.
+``Non-trivial'' counts the cases in which at least one query is needed; for the criteria, in which the query
+set is a certificate (monotone $w(c)$: more than two different weights occur); for Lemma~\ref{lem:tests}, in
+which no valid states exist; for Lemma~\ref{lem:colour}, in which the graph is not $3$-colourable (only
+$K_4$).}\smallskip
+\label{tab:checks}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Statement & Compared with & Size & Cases & Non-trivial & Wrong \\
+\midrule
+Theorem~\ref{thm:criterion}, any weights & all $k$-subsets & $N\le 6$ & 9{,}592{,}629 & 8{,}279{,}295 & 0 \\
+Theorem~\ref{thm:criterion}, monotone $w(c)$ & all $k$-subsets & $N\le 7$ & 3{,}114{,}700 & 663{,}471 & 0 \\
+Theorem~\ref{thm:one}, any costs & all query sets & $N\le 8$ & 2{,}194{,}377 & 504{,}607 & 0 \\
+exact value, one list, any costs & all query sets & $N\le 7$ & 163{,}861 & 80{,}431 & 0 \\
+Theorem~\ref{thm:middle} & all $k$-subsets & $N\le 8$ & 4{,}800{,}592 & 4{,}040{,}723 & 0 \\
+two lists, equal costs & all query sets & $N\le 10$ & 539{,}032 & 137{,}476 & 0 \\
+two lists, equal costs & integer program & $15\le N\le 40$ & 36{,}696 & 20{,}798 & 0 \\
+two lists, any costs & all query sets & $N\le 9$ & 173{,}978 & 66{,}160 & 0 \\
+two lists, any costs & integer program & $12\le N\le 16$ & 19{,}065 & 12{,}500 & 0 \\
+sum over 2--3 requests & all query sets & $N\le 5$ each & 444{,}810 & 162{,}257 & 0 \\
+Lemma~\ref{lem:embed} & all query sets & $n\le 6$ & 74{,}615 & 65{,}941 & 0 \\
+Lemma~\ref{lem:embed} & integer program & $3\le n\le 7$ & 9{,}251 & 9{,}165 & 0 \\
+Lemma~\ref{lem:tests}, random tests & exact sweep & 2--3 triples & 18{,}219 & 1{,}007 & 0 \\
+Lemma~\ref{lem:colour}, all graphs & search over states & $\le 4$ vertices & 75 & 1 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
